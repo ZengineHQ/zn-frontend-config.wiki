@@ -5,10 +5,28 @@
 
 [[Example]]
 
+[[API]]
+
 [[Field Types]]
 
 # Field Types
-[[Form Field]]
+[[Form Input]]
+
+[[Field Input]]
+
+[[Folder Input]]
+
+[[Textfield Input]]
+
+[[Textarea Input]]
+
+[[Number Input]]
+
+[[Select Input]]
+
+[[Markup Input]]
+
+[[Choice Input]]
 
 # Advanced
 [[Interaction with Hooks]]
