@@ -1,4 +1,4 @@
-**Multi Config** is a helper module for implementing settings forms for Zengine frontend plugins.
+**Config** is a helper module for implementing settings forms for Zengine frontend plugins.
 
 ### Highlights
 
@@ -12,7 +12,7 @@
 
 ```shell
 # Run this from your frontend plugin's src diretory.
-npm i @zenginehq/frontend-multi-config --save
+npm i @zenginehq/frontend-config --save
 ```
 
 It's important that this gets inside under the `src` directory, alongside your plugin's other code if not Maya won't build it properly.
@@ -20,9 +20,9 @@ It's important that this gets inside under the `src` directory, alongside your p
 ### Updating
 
 ```shell
-npm i @zenginehq/frontend-multi-config@latest --save
+npm i @zenginehq/frontend-config@latest --save
 ```
 
 ***
 
-Continue reading about Multi Config [[Concepts]]
+Continue reading about Config [[Concepts]]
