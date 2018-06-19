@@ -14,4 +14,6 @@ A `field` is a form input that collects data from a user.
 
 Fields can be of different types ranging from a simple text field to a workspace form folder picker.
 
+***
+
 Continue for an [[Example]] or read more about [[Field Types]]
