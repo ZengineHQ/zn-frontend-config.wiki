@@ -15,4 +15,4 @@ config.field({
 
 Previous: [[Folder Input]] 
 
-Next: [[Number Input]]
+Next: [[Textarea Input]]
