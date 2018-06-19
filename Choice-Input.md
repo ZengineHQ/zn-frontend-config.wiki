@@ -16,7 +16,7 @@ config.field({
   id: 'myChoice',
   name: 'Pick the correct answer',
   type: 'choice',
-  mode: 'select,
+  mode: 'select',
   restrict: 'radio'
 });
 ```
