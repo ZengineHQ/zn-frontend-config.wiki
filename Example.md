@@ -32,18 +32,10 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', functi
       type: 'folder',
     })
     .field({
-      id: 'eligibleFolder',
-      name: 'Eligible Folder',
-      help: 'The folder records go to when they are eligible.',
-      type: 'folder',
-    })
-    .page('Second Page')
-    .field({
-      id: 'ineligibleFolder',
-      name: 'Ineligible Folder',
-      help: 'The folder records go to when they are ineligible.',
-      type: 'folder',
-      belongsTo: 'formId'
+      id: 'scoreField',
+      name: 'Score',
+      type: 'field',
+      restrict: 'text-input|number'
     });
 	
   // For advanced usage you can also listen for certain multi config events.
