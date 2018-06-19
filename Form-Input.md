@@ -1,6 +1,8 @@
 A `form` input is a dropdown that allows you to pick one of the forms in the given workspace.
 
-It doesn't provide any additional options.
+It has the following extra settings:
+
+- **exclusive**: One of `true` to make it so that once picked for one input a form may not be picked for any others or `false` to let the same form be selected more than once. Defaults to `true`.
 
 ```js
 config.field({
