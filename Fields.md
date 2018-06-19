@@ -12,6 +12,14 @@ var fieldOptions = {
 config.page('my page');
 config.field(fieldOptions);
 ```
+Note that fields get automatically added to the last defined page so you can chain multiple `.field()` calls after a page and add multiple fields to that page in one go:
+
+```js
+config.page('my page')
+  .field(fieldOpts1)
+  .field(fieldOpts2)
+  .field(fieldOpts3);
+```
 
 ### Options
 
