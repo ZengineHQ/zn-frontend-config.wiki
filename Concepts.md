@@ -16,4 +16,4 @@ Fields can be of different types ranging from a simple text field to a workspace
 
 ***
 
-Continue for an [[Example]] or read more about [[Field Types]]
+Continue for an [[Example]] or read more about [[Fields]]
