@@ -8,4 +8,21 @@
 - Toggling configurations on and off
 - Highly extensible via _hooks_ and _custom input types_
 
+### Installation
+
+```shell
+# Run this from your frontend plugin's src diretory.
+npm i @zenginehq/frontend-multi-config --save
+```
+
+It's important that this gets inside under the `src` directory, alongside your plugin's other code if not Maya won't build it properly.
+
+### Updating
+
+```shell
+npm i @zenginehq/frontend-multi-config@latest --save
+```
+
+***
+
 Continue reading about [[Concepts]]
