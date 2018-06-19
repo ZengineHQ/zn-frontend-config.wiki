@@ -33,4 +33,4 @@ The following events exist:
 
 ***
 
-Continue on and learn about our first input type the [[Form Input]]
+Find out how to create [[Custom Field Types]]
