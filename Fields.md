@@ -50,4 +50,4 @@ The following field types are available out of the box:
 
 ***
 
-Continue reading about [[Events]] or find out how to create [[Custom Field Types]]
+Continue on and learn about our first input type the [[Form Input]] or find out how to create [[Custom Field Types]]
