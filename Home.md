@@ -25,4 +25,4 @@ npm i @zenginehq/frontend-multi-config@latest --save
 
 ***
 
-Continue reading about [[Concepts]]
+Continue reading about Multi Config [[Concepts]]
