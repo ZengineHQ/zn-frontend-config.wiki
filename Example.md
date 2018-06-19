@@ -10,10 +10,9 @@ Working with Multi Config is easy: you just drop the directive in a template, in
 
 ```js
 // controller.js
-plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', function ($scope, multiConfigSettings){
-  // Instantiate a new object instance and use the fluid api to set up your settings page.
-  // It has sensible defaults built in so everything is optional.
-  $scope.config = new multiConfigSettings('My Awesome Settings')
+plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', function ($scope, MultiConfig){
+  // Create and configure a new Multi Config instance and assign it to the $scope for the directive.
+  $scope.config = new MultiConfig('My Awesome Settings')
     .multi(false)
     .toggle(true)
     .help('this is some help text')
@@ -38,7 +37,7 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', functi
       restrict: 'text-input|number'
     });
 	
-  // For advanced usage you can also listen for certain multi config events.
+  // For advanced usage you can also listen for multi config events.
   $scope.config.on('init', function (data) {
     console.log('module initialized with this data', data);
   });
