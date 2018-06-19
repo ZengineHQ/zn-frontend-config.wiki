@@ -6,7 +6,7 @@
 - Multi-page forms
 - Multiple configurations
 - Toggling configurations on and off
-- Highly extensible via _hooks_ and _custom field types_
+- Highly extensible via _events_ and _custom field types_
 
 ### Installation
 
