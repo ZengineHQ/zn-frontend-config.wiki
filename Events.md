@@ -1,4 +1,4 @@
-Various events are emitted at various stages of the multi config workflow and can be used to achieve deeper customization for more complex settings forms.
+Various events are emitted at various stages of the Config workflow and can be used to achieve deeper customization for more complex settings forms.
 
 In order to react to an event you simply register a handler using `.on()`:
 
