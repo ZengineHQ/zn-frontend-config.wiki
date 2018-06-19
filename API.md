@@ -15,4 +15,4 @@ There are also a couple methods for more advanced use cases:
 
 ***
 
-Continue to read more about [[Pages]] and [[Field Types]], skip and learn about [[Events]] or maybe go all out and learn about [[Custom Field Types]]
+Continue to read more about [[Pages]] and [[Fields]], skip and learn about [[Events]] or maybe go all out and learn about [[Custom Field Types]]
