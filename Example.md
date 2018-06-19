@@ -53,4 +53,4 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', functi
 
 ***
 
-Continue and learn about [[Settings]] or read more about [[Events]]
+Continue and learn about the [[API]] or read more about [[Events]]
