@@ -1,4 +1,4 @@
-Working with Multi Config is easy: you just drop in the directive in a template, inject the service in the controller and configure it.
+Working with Multi Config is easy: you just drop the directive in a template, inject the service in the controller and configure it.
 
 ```html
 <!-- template.html -->
