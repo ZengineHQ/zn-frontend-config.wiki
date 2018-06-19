@@ -12,8 +12,6 @@
 
 [[Fields]]
 
-[[Events]]
-
 # Field Types
 
 [[Form Input]]
@@ -36,6 +34,6 @@
 
 # Advanced
 
-[[Interacting with Hooks]]
+[[Events]]
 
 [[Custom Field Types]]
