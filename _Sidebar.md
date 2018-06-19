@@ -22,7 +22,7 @@
 
 [[Folder Input]]
 
-[[Textfield Input]]
+[[Text Input]]
 
 [[Textarea Input]]
 
