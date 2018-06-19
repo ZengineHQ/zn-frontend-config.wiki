@@ -11,7 +11,7 @@ Working with Config is easy: you just drop the directive in a template, inject t
 ```js
 // controller.js
 plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', function ($scope, Config){
-  // Create and configure a new Multi Config instance and assign it to the $scope for the directive.
+  // Create and configure a new Config instance and assign it to the $scope for the directive.
   $scope.config = new Config('My Awesome Settings')
     .multi(false)
     .toggle(true)
@@ -37,7 +37,7 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', function ($
       restrict: 'text-input|number'
     });
 	
-  // For advanced usage you can also listen for multi config events.
+  // For advanced usage you can also listen for Config events.
   $scope.config.on('init', function (data) {
     console.log('module initialized with this data', data);
   });
