@@ -13,6 +13,6 @@ config.field({
 
 ***
 
-Previous: [[Folder Input]] 
+Previous: [[Textarea Input]] 
 
 Next: [[Dropdown Input]]
