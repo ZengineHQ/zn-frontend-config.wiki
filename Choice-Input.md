@@ -25,4 +25,4 @@ config.field({
 
 Previous: [[Markup Input]] 
 
-Feeling fancy? [[Interacting with Hooks]]
+Feeling fancy? [[Events]]
