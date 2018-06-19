@@ -7,7 +7,7 @@ It has the following extra settings:
 
 ```js
 config.field({
-  id: 'myField
+  id: 'myField',
   name: 'Pick a field'
   type: 'field',
   belongsTo: 'myForm',
@@ -15,7 +15,16 @@ config.field({
 });
 ```
 
- with `belongsTo` automatically set to that form.
+Note `belongsTo` is optional and can be omitted if we've already defined a `form` input in the current page:
+
+```js
+config.field(formInput).field({
+  id: 'myField',
+  name: 'Pick a field'
+  type: 'field',
+  restrict: 'text-input'
+});
+```
 
 ***
 
