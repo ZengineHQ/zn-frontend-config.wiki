@@ -1,4 +1,4 @@
-A page is nothing more than a container for fields.  It only accepts one parameter which is a unique name:
+A `page` is nothing more than a container for fields.  It only accepts one parameter which is a unique name:
 
 ```js
 var config = new multiConfigSettings('My Awesome Settings');
