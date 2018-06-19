@@ -9,6 +9,8 @@
 
 [[Field Types]]
 
+[[Events]]
+
 # Field Types
 [[Form Input]]
 
