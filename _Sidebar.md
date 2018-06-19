@@ -36,6 +36,6 @@
 
 # Advanced
 
-[[Interaction with Hooks]]
+[[Interacting with Hooks]]
 
 [[Custom Field Types]]
