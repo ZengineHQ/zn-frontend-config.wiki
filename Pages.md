@@ -1,7 +1,7 @@
 A `page` is nothing more than a container for fields.  It only accepts one parameter which is a unique name:
 
 ```js
-var config = new multiConfigSettings('My Awesome Settings');
+var config = new Config('My Awesome Settings');
 
 config.page('First Page');
 config.page('Second Page');
