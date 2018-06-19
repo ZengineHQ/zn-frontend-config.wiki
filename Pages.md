@@ -17,3 +17,7 @@ config.field(fieldDefinition);
 // or chain the method calls
 config.page('My Page').field(fieldDefinition);
 ```
+
+***
+
+Continue and read about [[Fields]]
