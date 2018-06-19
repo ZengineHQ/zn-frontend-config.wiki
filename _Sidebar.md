@@ -1,6 +1,6 @@
 # Overview
 
-[Introduction](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki)
+[Introduction](https://github.com/ZengineHQ/zn-frontend-config/wiki)
 
 [[Concepts]]
 
@@ -14,23 +14,23 @@
 
 # Field Types
 
-[Form](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Form-Input)
+[Form](https://github.com/ZengineHQ/zn-frontend-config/wiki/Form-Input)
 
-[Field](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Field-Input)
+[Field](https://github.com/ZengineHQ/zn-frontend-config/wiki/Field-Input)
 
-[Folder](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Folder-Input)
+[Folder](https://github.com/ZengineHQ/zn-frontend-config/wiki/Folder-Input)
 
-[Text](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Text-Input)
+[Text](https://github.com/ZengineHQ/zn-frontend-config/wiki/Text-Input)
 
-[Textarea](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Textarea-Input)
+[Textarea](https://github.com/ZengineHQ/zn-frontend-config/wiki/Textarea-Input)
 
-[Number](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Number-Input)
+[Number](https://github.com/ZengineHQ/zn-frontend-config/wiki/Number-Input)
 
-[Dropdown](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Dropdown-Input)
+[Dropdown](https://github.com/ZengineHQ/zn-frontend-config/wiki/Dropdown-Input)
 
-[Markup](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Markup-Input)
+[Markup](https://github.com/ZengineHQ/zn-frontend-config/wiki/Markup-Input)
 
-[Choice](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Choice-Input)
+[Choice](https://github.com/ZengineHQ/zn-frontend-config/wiki/Choice-Input)
 
 # Advanced
 
@@ -40,7 +40,7 @@
 
 # Cookbook
 
-[Index](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Cookbook)
+[Index](https://github.com/ZengineHQ/zn-frontend-config/wiki/Cookbook)
 
 [[Backend Services]]
 
