@@ -7,3 +7,5 @@
 - Multiple configurations
 - Toggling configurations on and off
 - Highly extensible via _hooks_ and _custom input types_
+
+Continue reading about [[Concepts]]
