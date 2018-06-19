@@ -27,3 +27,7 @@ You must then create a template to render your new field:
 ```
 
 Note: You have access the the same `$scope` as other fields so refer to their [implementations](src/inputs) for more details.
+
+***
+
+Want more? Check out the [[Cookbook]] for some examples
