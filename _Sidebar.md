@@ -28,7 +28,7 @@
 
 [[Number Input]]
 
-[[Select Input]]
+[[Dropdown Input]]
 
 [[Markup Input]]
 
