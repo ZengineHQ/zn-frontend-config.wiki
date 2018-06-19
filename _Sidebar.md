@@ -1,6 +1,6 @@
 # Overview
 
-[[Home]]
+[Introduction](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki)
 
 [[Concepts]]
 
