@@ -3,14 +3,14 @@ Working with Multi Config is easy: you just drop in the directive in a template,
 ```html
 <!-- template.html -->
 <script type="text/ng-template" id="wgn-settings">
-	<wgn-multi-config options="config"></wgn-multi-config>
+  <wgn-multi-config options="config"></wgn-multi-config>
 </script>
 
 ```
 
 ```js
 // controller.js
-plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', function ($scope, multiConfigSettings) {
+plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', function ($scope, multiConfigSettings){
   // Instantiate a new object instance and use the fluid api to set up your settings page.
   // It has sensible defaults built in so everything is optional.
   $scope.config = new multiConfigSettings('My Awesome Settings')
