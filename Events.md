@@ -12,7 +12,7 @@ A few special events allow you to modify config data.  See the [[Cookbook]] for 
 
 ```js
 // Alter configuration data just before it's saved into Firebase.
-config.on('preSave', function (data) {
+config.on('save', function (data) {
   data.foo = 'bar';
   return data;
 });
