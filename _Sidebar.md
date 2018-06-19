@@ -10,7 +10,7 @@
 
 [[Pages]]
 
-[[Field Types]]
+[[Fields]]
 
 [[Events]]
 
