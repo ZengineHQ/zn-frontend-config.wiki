@@ -1,1 +1,16 @@
-The form input allows you to select a form from your workspace.
+A `form` input is a dropdown that allows you to pick one of the forms in the given workspace.
+
+It doesn't provide any additional options.
+
+```js
+config.field({
+  id: 'myForm',
+  name: 'Pick a form',
+  required: true, // Just being explicit about it, this defaults to true anyway
+  type: 'form'
+});
+```
+
+***
+
+Next: [[Field Input]]
