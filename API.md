@@ -5,7 +5,7 @@ The Multi Config API exposes a handful on methods for building your configuratio
 - **help(_string_)**: Customize the help text that will be displayed below the heading
 - **multi(_boolean_)**: One of `true` to support multiple configurations or `false` to have a single configuration. Defaults to `false`
 - **toggle(_boolean_)**: One of `true` to allow enabling and disabling a configuration (ie: to prevent webhooks running) or `false` for configurations to be always on. Defaults to `true`
-- **page(_string_)**: Add a page
+- **page(_string_)**: Add a page, simply give it a unique title
 - **field(_object_)**: Add a field
 
 There are also a couple methods for more advanced use cases:
