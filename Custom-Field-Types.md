@@ -26,7 +26,7 @@ You must then create a template to render your new field:
 </script>
 ```
 
-Note: You have access the the same `$scope` as other fields so refer to their [implementations](src/inputs) for more details.
+Note: You have access the the same `$scope` as other fields so refer to their [implementations](https://github.com/ZengineHQ/zn-frontend-multi-config/tree/master/src/inputs) for more details.
 
 ***
 
