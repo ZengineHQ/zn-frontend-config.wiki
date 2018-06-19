@@ -42,12 +42,6 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', functi
   $scope.config.on('init', function (data) {
     console.log('module initialized with this data', data);
   });
-
-  $scope.config.on('preSave', function (data) {
-    // You can alter the data being saved.
-    data.foo = 'bar';
-    return data;
-  });
 }]);
 ```
 
