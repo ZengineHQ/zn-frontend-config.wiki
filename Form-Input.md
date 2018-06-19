@@ -6,6 +6,7 @@ It doesn't provide any additional options.
 config.field({
   id: 'myForm',
   name: 'Pick a form',
+  help: 'This is some help text',
   required: true, // Just being explicit about it, this defaults to true anyway
   type: 'form'
 });
