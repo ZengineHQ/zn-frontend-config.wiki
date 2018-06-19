@@ -1,4 +1,4 @@
-The Multi Config API exposes a handful on methods for building your configuration page.
+The Config API exposes a handful on methods for building your configuration page.
 
 - **title(_string_)**: Customize the heading that will be displayed at the top of the page
 - **icon(_string_)**: Customize the icon to display next to heading
