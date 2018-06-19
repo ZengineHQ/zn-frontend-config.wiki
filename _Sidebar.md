@@ -6,9 +6,9 @@
 
 [[Example]]
 
-[[Pages]]
-
 [[API]]
+
+[[Pages]]
 
 [[Field Types]]
 
