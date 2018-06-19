@@ -1,18 +1,18 @@
-Working with Multi Config is easy: you just drop the directive in a template, inject the service in the controller and configure it. :rocket:
+Working with Config is easy: you just drop the directive in a template, inject the service in the controller and configure it. :rocket:
 
 ```html
 <!-- template.html -->
 <script type="text/ng-template" id="wgn-settings">
-  <wgn-multi-config options="config"></wgn-multi-config>
+  <wgn-config options="config"></wgn-config>
 </script>
 
 ```
 
 ```js
 // controller.js
-plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnMultiConfigSettings', function ($scope, MultiConfig){
+plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', function ($scope, Config){
   // Create and configure a new Multi Config instance and assign it to the $scope for the directive.
-  $scope.config = new MultiConfig('My Awesome Settings')
+  $scope.config = new Config('My Awesome Settings')
     .multi(false)
     .toggle(true)
     .help('this is some help text')
