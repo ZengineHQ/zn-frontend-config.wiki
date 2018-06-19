@@ -1,7 +1,7 @@
 A `field` is a form input that you add to a settings `page`.  You can add a field by calling `.field()` on a config object, provided you've added at least one page.
 
 ```js
-var config = new multiConfigSettings('My Awesome Settings');
+var config = new Config('My Awesome Settings');
 
 var fieldOptions = {
   id: 'myField',
@@ -38,15 +38,15 @@ Please note that some specific field types may also define additional options.
 
 The following field types are available out of the box:
 
-- [form](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Form-Input)
-- [field](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Field-Input)
-- [folder](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Folder-Input)
-- [text](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Text-Input)
-- [number](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Number-Input)
-- [textarea](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Textarea-Input)
-- [dropdown](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Dropdown-Input)
-- [markup](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Markup-Input)
-- [choice](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Choice-Input)
+- [form](https://github.com/ZengineHQ/zn-frontend-config/wiki/Form-Input)
+- [field](https://github.com/ZengineHQ/zn-frontend-config/wiki/Field-Input)
+- [folder](https://github.com/ZengineHQ/zn-frontend-config/wiki/Folder-Input)
+- [text](https://github.com/ZengineHQ/zn-frontend-config/wiki/Text-Input)
+- [number](https://github.com/ZengineHQ/zn-frontend-config/wiki/Number-Input)
+- [textarea](https://github.com/ZengineHQ/zn-frontend-config/wiki/Textarea-Input)
+- [dropdown](https://github.com/ZengineHQ/zn-frontend-config/wiki/Dropdown-Input)
+- [markup](https://github.com/ZengineHQ/zn-frontend-config/wiki/Markup-Input)
+- [choice](https://github.com/ZengineHQ/zn-frontend-config/wiki/Choice-Input)
 
 ***
 
