@@ -1,11 +1,45 @@
+A `field` is a form input that you add to a settings `page`.  You can add a field by calling `.field()` on a config object, provided you've added at least one page.
+
+```js
+var config = new multiConfigSettings('My Awesome Settings');
+
+var fieldOptions = {
+  id: 'myField',
+  name: 'Test Field',
+  type: 'text'
+};
+
+config.page('my page');
+config.field(fieldOptions);
+```
+
+### Options
+
+All fields (except the special _markup_ one) have the following common options:
+
+- **id**: A unique slug identifier. This will be used as the key in firebase to store the value
+- **name**: A name. This will be used as the label
+- **help**: Optional. Help text to display below the input
+- **required**: One of `true` to make the input required or `false` to make it optional. Defaults to `true`.
+- **type**: The `field type` (see below)
+- **highlighted**: One of `true` or `false` to mark the input as highlighted. Highlighted inputs are displayed on the configuration list. **Note**: Only 2 fields can be highlighted at any given moment.
+
+Please note that some specific field types may also define additional options.
+
+### Types
+
 The following field types are available out of the box:
 
-- [form](#form)
-- [field](#field)
-- [folder](#folder)
-- [text](#text)
-- [number](#number)
-- [textarea](#textarea)
-- [select](#select)
-- [markup](#markup)
-- [choice](#choice)
+- [form](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Form-Input)
+- [field](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Field-Input)
+- [folder](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Folder-Input)
+- [text](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Text-Input)
+- [number](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Number-Input)
+- [textarea](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Textarea-Input)
+- [select](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Select-Input)
+- [markup](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Markup-Input)
+- [choice](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Choice-Input)
+
+***
+
+Continue reading about [[Events]] or find out how to create [[Custom Field Types]]
