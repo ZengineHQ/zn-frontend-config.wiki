@@ -44,7 +44,7 @@ The following field types are available out of the box:
 - [text](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Text-Input)
 - [number](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Number-Input)
 - [textarea](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Textarea-Input)
-- [select](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Select-Input)
+- [dropdown](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Dropdown-Input)
 - [markup](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Markup-Input)
 - [choice](https://github.com/ZengineHQ/zn-frontend-multi-config/wiki/Choice-Input)
 
