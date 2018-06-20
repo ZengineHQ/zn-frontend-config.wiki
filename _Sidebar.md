@@ -4,7 +4,7 @@
 
 [[Concepts]]
 
-[[Example]]
+[[Setup]]
 
 [[API]]
 
