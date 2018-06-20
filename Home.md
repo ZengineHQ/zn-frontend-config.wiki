@@ -23,6 +23,10 @@ It's important that this gets inside under the `src` directory, alongside your p
 npm i @zenginehq/frontend-config@latest --save
 ```
 
+### Screenshot
+
+![Config module](https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/view-grid.png)
+
 ***
 
 Continue reading about Config [[Concepts]]
