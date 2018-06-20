@@ -9,7 +9,8 @@ config.field({
   id: 'myForm',
   name: 'Pick a form',
   help: 'This is some help text',
-  required: true, // Just being explicit about it, this defaults to true anyway
+  required: true, // Just being explicit about it, this defaults to true anyway,
+  exclusive: false,
   type: 'form'
 });
 ```
