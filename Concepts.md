@@ -16,4 +16,4 @@ Fields can be of different types ranging from a simple text field to a workspace
 
 ***
 
-Continue for an [[Example]] or read more about [[Pages]] and [[Fields]]
+Continue to read about [[Setup]] or more about [[Pages]] and [[Fields]]
