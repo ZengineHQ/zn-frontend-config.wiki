@@ -20,16 +20,16 @@ Note `belongsTo` is optional and can be omitted if we've already defined a `form
 
 ```js
 config.field({
-  id: 'myForm',
-  name: 'Pick a form'
-  type: 'form'
+    id: 'myForm',
+    name: 'Pick a form'
+    type: 'form'
   })
   .field({
-  id: 'myField',
-  name: 'Pick a field'
-  type: 'field',
-  restrict: 'text-input'
-  // belongsTo automatically becomes "myForm"
+    id: 'myField',
+    name: 'Pick a field'
+    type: 'field',
+    restrict: 'text-input'
+    // belongsTo automatically becomes "myForm"    <---------
 });
 ```
 
