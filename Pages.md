@@ -18,6 +18,14 @@ config.field(fieldDefinition);
 config.page('My Page').field(fieldDefinition);
 ```
 
+### Examples
+
+A single page with no tabs:
+
+![Page no tabs](https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/form-no-tabs.png)
+
+![A page with tabs](https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/form-tabs.png)
+
 ***
 
 Continue and read about [[Fields]]
