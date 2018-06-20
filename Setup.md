@@ -16,7 +16,7 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', function ($
     .multi(false)
     .toggle(true)
     .help('this is some help text')
-    .icon('emo-devil')
+    .icon('emo-sunglasses')
     .page('First Page')
     .field({
       id: 'formId',
