@@ -19,11 +19,17 @@ config.field({
 Note `belongsTo` is optional and can be omitted if we've already defined a `form` input in the current page:
 
 ```js
-config.field(formInput).field({
+config.field({
+  id: 'myForm',
+  name: 'Pick a form'
+  type: 'form'
+  })
+  .field({
   id: 'myField',
   name: 'Pick a field'
   type: 'field',
   restrict: 'text-input'
+  // belongsTo automatically becomes "myForm"
 });
 ```
 
