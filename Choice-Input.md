@@ -21,6 +21,16 @@ config.field({
 });
 ```
 
+## Examples
+
+Here's a Choice input in "select" mode:
+
+![Choice select mode](https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/choice-select.png)
+
+Here's a Choice input in "score" mode:
+
+![Choice score mode](https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/choice-score.png)
+
 ***
 
 Previous: [[Markup Input]] 
