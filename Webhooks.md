@@ -27,10 +27,15 @@ Now we can implement each callback function:
 
 function mySaveHook(config) {
   if (!('webhookId' in config)) {
-    return myWebhookService.create(config).then(function (webhookData) {
-      config.webhookId = webhookData.id;
-      config.webhookKey = webhookData.secretKey;
-      return config;
+    var options = {
+      url: 'check',
+     'form.id': config.myForm
+    };
+    return Webhook.create(options).then(function (webhookData) {
+      return {
+        webhookId: webhookData.id,
+        webhookKey: webhookData.secretKey
+      }
     });
   }
 }
@@ -41,15 +46,7 @@ function mySaveHook(config) {
 
 function myEnableHook(config) {
   if ('webhookId' in config && config.webhookId) {
-    return myWebhookService.enable(webhookId).then(function () {
-      // We always want to make sure we're returning the same object we got or nothing
-      // at all because whatever gets returned will be added the config.
-      return config;
-    }).catch(function (err) {
-       znMessage('Oops, something went wrong', 'error');
-       config.enabled = false;
-       return config;
-    });
+    return Webhook.enable(data.webhookId);
   }
 }
 
