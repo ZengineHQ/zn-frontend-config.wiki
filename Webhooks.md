@@ -40,17 +40,21 @@ function mySaveHook(config) {
   }
 }
 
-// The enabled and disabled events get fired right before updated config gets
-// saved after being enabled/disabled so if something goes wrong we can undo the
-// change before it gets saved.
-
 function myEnableHook(config) {
   if ('webhookId' in config && config.webhookId) {
     return Webhook.enable(data.webhookId);
   }
 }
 
-// You get the picture for disabling and updating...
+function myDisableHook(config) {
+  if ('webhookId' in config && config.webhookId) {
+    return Webhook.disable(config.webhookId);
+  }
+}
+
+function myUpdateHook(data) {
+  return Webhook.update(data);
+}
 ```
 
 ### Companion module
