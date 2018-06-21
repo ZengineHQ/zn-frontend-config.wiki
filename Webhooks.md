@@ -55,3 +55,7 @@ function myEnableHook(config) {
 
 // You get the picture for disabling and updating...
 ```
+
+### Companion module
+
+When working with Webhooks in a Zengine frontend plugin you might want to consider using the [@zenginehq/frontend-webhooks](https://www.npmjs.com/package/@zenginehq/frontend-webhooks) package to help out and save time.
