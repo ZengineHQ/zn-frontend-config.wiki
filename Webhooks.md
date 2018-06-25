@@ -52,8 +52,8 @@ function myDisableHook(config) {
   }
 }
 
-function myUpdateHook(data) {
-  return Webhook.update(data);
+function myDeleteHook(data) {
+  return Webhook.delete(data);
 }
 ```
 
