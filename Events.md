@@ -1,6 +1,6 @@
 Events are emitted at various stages of the Config workflow and can be used to achieve deeper customization for more complex settings forms.
 
-In order to react to an event you simply register a handler using `.on()`:
+In order to listen for an event you register a handler using `.on()`:
 
 ```js
 config.on('init', function (data) {
@@ -15,10 +15,13 @@ A few special events allow you to modify config data.  See the [[Cookbook]] for 
 config.on('save', function (data) {
   data.foo = 'bar';
   return data;
+
+  // You can return a promise too.
+  return $q.when(data);
 });
 ```
 
-You can chain `on()` calls as much as you want to subscribe to any number of events but at the moment you can only register a single callback.
+You can chain multiple `on()` calls to subscribe to any number of events and also attach multiple listeners to the same event.
 
 The following events exist:
 
