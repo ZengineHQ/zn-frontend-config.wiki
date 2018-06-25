@@ -15,9 +15,9 @@ firebase().child(workspaceId).child('settings').child(configId).once('value', fu
   console.log('settings', settings);
 });
 
-// Using zn-backend-firebase (awesome)
-var zbf = require('zn-backend-firebase');
-zbf.load([workspaceId, 'settings', configId]).then(function (settings) {
+// Using the backend firebase helper (awesome)
+var $firebase = require('@zenginehq/backend-firebase');
+$firebase.load([workspaceId, 'settings', configId]).then(function (settings) {
   console.log('settings', settings);
 });
 ```
