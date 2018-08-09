@@ -3,21 +3,21 @@ In order to leverage multiple configs in your backend services it's recommended 
 Then in your backend service:
 
 ```js
-var configId = eventData.request.query.config;
+const configId = eventData.request.query.config;
 
 if (!configId){
-  eventData.response.status(403).send('Config id required');
+  return eventData.response.status(403).send('Config id required');
 }
 
 // Vanilla (boo)
-firebase().child(workspaceId).child('settings').child(configId).once('value', function(snapshot) {
+firebase().child(workspaceId).child('settings').child(configId).once('value', snapshot => {
   settings = snapshot.val();
   console.log('settings', settings);
 });
 
 // Using the backend firebase helper (awesome)
-var $firebase = require('@zenginehq/backend-firebase');
-$firebase.load([workspaceId, 'settings', configId]).then(function (settings) {
+const $firebase = require('@zenginehq/backend-firebase');
+$firebase.load([workspaceId, 'settings', configId]).then(settings => {
   console.log('settings', settings);
 });
 ```
