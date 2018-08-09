@@ -9,15 +9,15 @@ if (!configId){
   return eventData.response.status(403).send('Config id required');
 }
 
-// Vanilla (boo)
-firebase().child(workspaceId).child('settings').child(configId).once('value', snapshot => {
-  settings = snapshot.val();
-  console.log('settings', settings);
-});
-
 // Using the backend firebase helper (awesome)
 const $firebase = require('@zenginehq/backend-firebase');
 $firebase.load([workspaceId, 'settings', configId]).then(settings => {
+  console.log('settings', settings);
+});
+
+// Vanilla (boo)
+firebase().child(workspaceId).child('settings').child(configId).once('value', snapshot => {
+  settings = snapshot.val();
   console.log('settings', settings);
 });
 ```
