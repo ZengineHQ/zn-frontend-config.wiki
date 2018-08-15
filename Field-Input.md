@@ -2,7 +2,7 @@ A `field` input is a special dropdown that allows you to pick a field from a cer
 
 It has the following extra settings:
 
-- **belongsTo**: Optional. The field id for the `form` input this should load fields from. If left blank it will default to the last defined form input on the current page.
+- **belongsTo**: Optional. The id for the `form` input this should load fields from. If left blank it will default to the last defined form input on the current page.
 - **restrict**: Whether to restrict to a certain Zengine field type. Possible options are: `text-input`, `date-picker`, `linked`, etc. You can also combine multiple types using a pipe `|` like you would when using `znData`, ie: `text-input|date-picker|radio`
 - **exclusive**: One of `true` to make it so that once picked for one input a field may not be picked for any others or `false` to let the same field be selected more than once. Defaults to `true`.
 
