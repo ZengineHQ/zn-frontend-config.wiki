@@ -35,4 +35,4 @@ Here's a Choice input in "score" mode:
 
 Previous: [[Markup Input]] 
 
-Feeling fancy? [[Events]]
+Next: [[Workspace Input]]
