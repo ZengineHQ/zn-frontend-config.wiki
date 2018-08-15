@@ -47,6 +47,7 @@ The following field types are available out of the box:
 - [dropdown](https://github.com/ZengineHQ/zn-frontend-config/wiki/Dropdown-Input)
 - [markup](https://github.com/ZengineHQ/zn-frontend-config/wiki/Markup-Input)
 - [choice](https://github.com/ZengineHQ/zn-frontend-config/wiki/Choice-Input)
+- [workspace](https://github.com/ZengineHQ/zn-frontend-config/wiki/Workspace-Input)
 
 ***
 
