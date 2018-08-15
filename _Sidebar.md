@@ -32,6 +32,8 @@
 
 [Choice](https://github.com/ZengineHQ/zn-frontend-config/wiki/Choice-Input)
 
+[Workspace](https://github.com/ZengineHQ/zn-frontend-config/wiki/Workspace-Input)
+
 # Advanced
 
 [[Events]]
