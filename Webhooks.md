@@ -39,9 +39,7 @@ It's a bit awkward but doing it like this means we don't need to make the config
 
 ## But wait, I want more control!
 
-Hey, alright, relax!  This was supposed to be a good thing!
-
-If you want full control over how your webhooks are enabled, you can still do it the old-school way using events (which is pretty much what the config module is doing for you anyway):
+Hey, alright, relax!  This was supposed to be a good thing... geez.... ok, so if you want full control over how your webhooks are enabled, you can still do it the old-school way using events (which is pretty much what the config module is doing for you anyway):
 
 ```js
 .on('save', function (data) {
