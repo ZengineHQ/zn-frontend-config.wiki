@@ -16,7 +16,7 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook
     .webhook(webhookService, {
      // url: 'http://www.url.com/whatever'
       url: 'my_backend_service',
-      'form.id': 'myField'
+      'form.id': 'myField'      // <!----- notice this is the same as the "id" in the field defined above
     })
 }]);
 ```
