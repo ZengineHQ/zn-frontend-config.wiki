@@ -6,9 +6,9 @@ It has the following extra setting:
 
 ```js
 config.field({
-  id: 'myNumber',
-  name: 'Pick a number',
-  type: 'number',
+  id: 'myDropdown',
+  name: 'Pick a choice',
+  type: 'dropdown',
   options: [
     {
       value: 'off',
