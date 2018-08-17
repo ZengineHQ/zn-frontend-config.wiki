@@ -10,7 +10,7 @@ Working with Config is easy: you just drop the directive in a template, inject t
 
 ```js
 // controller.js
-plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', function ($scope, Config){
+plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook', function ($scope, Config, webhook){
   // Create and configure a new Config instance and assign it to the $scope for the directive.
   $scope.config = new Config('My Awesome Settings')
     .multi(false)
