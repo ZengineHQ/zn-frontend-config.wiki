@@ -27,7 +27,7 @@ Note: The `webhookService` variable passed as the first argument to the `.webhoo
 
 So what's really going on here?  When we call `.webhook()` the config module will now use `wgnWebhook` to manage 3 different aspects of a webhook's lifecycle:
 
-- **creation**: when a configuration is saved a webhook will be created for the given form, automatically passing the config id as a query string param if multiple configs are enabled
+- **creation**: when a configuration is saved a webhook will be created for the given form, automatically passing the config id as a query string param called `config` if multiple configs are enabled
 
 - **toggling**: if configuration toggling is enabled, whenever a configuration is enabled or disabled, the webhook will be enabled/disabled accordingly in order to remain in sync with the plugin
 
