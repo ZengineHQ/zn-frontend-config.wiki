@@ -6,6 +6,7 @@
 - Multi-page forms
 - Multiple configurations
 - Toggling configurations on and off
+- Automatic webhook management
 - Highly extensible via _events_ and _custom field types_
 
 ### Installation
