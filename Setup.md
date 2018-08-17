@@ -41,9 +41,16 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', function ($
   $scope.config.on('init', function (data) {
     console.log('module initialized with this data', data);
   });
+
+  // For even more advanced usage you can enable webhook management.
+  $scope.webhook(webhook, {
+    // url: 'https://postbin/foo123'
+    url: 'my-service',
+    'form.id': 'formId'
+  });
 }]);
 ```
 
 ***
 
-Continue and learn about the [[API]] or read more about [[Events]]
+Continue and learn about the [[API]] or read more about [[Events]] or [[Webhooks]]
