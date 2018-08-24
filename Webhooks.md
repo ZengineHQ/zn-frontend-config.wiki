@@ -37,6 +37,77 @@ So what's really going on here?  When we call `.webhook()` the config module wil
 
 It's a bit awkward but doing it like this means we don't need to make the config module depend on the webhook module; it merely knows to use it if its available.
 
+## Filter Parameters
+
+Webhooks can be fine-tuned using the filter parameter to respond only to events that pertain to certain records. Refer to the [filter documentation](https://zenginehq.github.io/developers/rest-api/conventions/data-filters/) for more details on possible filter configurations.
+
+To create a webhook with a filter using the Config module, simply include your filter in the webhook options:
+
+```js
+.webhook(webhookService, {
+  url: 'my_backend_service',
+  'form.id': 'myField',
+  filter: {
+    and: [
+      {
+        prefix: '',
+        attribute: 'field123', // more on this below
+        value: 'a specific value'
+      }
+    ]
+  }
+})
+```
+
+Of course, the filter syntax in this example is exactly what the Zengine API is expecting to receive, and it is important to note that webhook creation will fail if this syntax is not exact (and any field IDs must reference actual fields attached to the actual record being watched). However, in the likely event that we do not know or can't predict exact field IDs or desired filter values in advance, we can abstract the attribute/value properties from the Config fields that most likely hold those values, using this syntax:
+
+```js
+.field({
+  id: 'user-selected-mode',
+  type: 'custom-dropdown', // Build custom dropdown to handle prefix options
+  name: 'Mode for filtering webhooks'
+})
+.field({
+  id: 'user-selected-field',
+  type: 'field',
+  name: 'Trigger Webhook Field'
+})
+.field({
+  id: 'user-selected-value',
+  type: 'number',
+  name: 'Threshold for triggering webhook'
+})
+.webhook(webhookService, {
+  url: 'my_backend_service',
+  'form.id': 'myField',
+  filter: {
+    and: [
+      {
+        prefix: { replaceValue: 'user-selected-mode' },
+        attribute: { replaceField: 'user-selected-field' },
+        value: { replaceValue: 'user-selected-value' }
+      }
+    ]
+  }
+})
+```
+
+In this example, the filter has been set up so that the webhook only triggers when the value of a user-determined field matches up in a user-determined way (i.e. greater than, less than, equal to, etc.) to a user-determined numeric threshold. If the user selects a field with ID of 456, a mode of 'min', and a threshold value of 5, then the resulting filter used to create this webhook will be:
+
+```js
+{
+  and: [
+    {
+      prefix: 'min',
+      attribute: 'field456',
+      value: 5
+    }
+  ]
+}
+```
+
+Use `replaceField` when the value will be a field ID that needs to be prefixed with 'field', and `replaceValue` for all other values that don't require augmentation. Naturally, because a prefix cannot be a field ID, using `replaceField` with prefix will break your plugin, as will allowing users to select a prefix that is accepted by the Zengine API.
+
 ## But wait, I want more control!
 
 Hey, alright, relax!  This was supposed to be a good thing... ok, so if you want full control over how your webhooks are managed, you can still do it the old-school way using events (which is pretty much what the config module is doing for you anyway):
