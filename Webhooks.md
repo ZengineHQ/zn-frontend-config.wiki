@@ -106,7 +106,7 @@ In this example, the filter has been set up so that the webhook only triggers wh
 }
 ```
 
-Use `replaceField` when the value will be a field ID that needs to be prefixed with 'field', and `replaceValue` for all other values that don't require augmentation. Naturally, because a prefix cannot be a field ID, using `replaceField` with prefix will break your plugin, as will allowing users to select a prefix that is accepted by the Zengine API.
+Use `replaceField` when the value will be a field ID that needs to be prefixed with 'field', and `replaceValue` for all other values that don't require augmentation. Naturally, because a prefix cannot be a field ID, using `replaceField` with prefix will break your plugin, as will allowing users to select a prefix that is not accepted by the Zengine API.
 
 ## But wait, I want more control!
 
