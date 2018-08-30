@@ -125,6 +125,7 @@ Hey, alright, relax!  This was supposed to be a good thing... ok, so if you want
       data.webhookKey = webhook.secretKey;
       // save updated config ...
     });
+  }
 })
 .on('enable', function (data) {
   return Webhook.enable(data.webhookId);
