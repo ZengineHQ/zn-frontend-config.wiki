@@ -31,6 +31,7 @@ All fields (except the special _markup_ one) have the following common options:
 - **required**: One of `true` to make the input required or `false` to make it optional. Defaults to `true`.
 - **type**: The `field type` (see below)
 - **highlighted**: One of `true` or `false` to mark the input as highlighted. Highlighted inputs are displayed on the configuration list. **Note**: Only 2 fields can be highlighted at any given moment.
+- **visible**: `function(config, fieldDef)`. Only show this field if the callback passed evaluates to true. 
 
 Please note that some specific field types may also define additional options.
 
