@@ -1,14 +1,15 @@
 A `choice` input is a special input that allows you to deal with Zengine fields that have choices, ie: `radio`, `checkbox` and `dropdown` fields.
 
-There are two different modes: `select` and `score`.
+There are three different modes: `select`, `multi-select`, `score`.
 
 - _Select_ allows one of the field's choices to be selected, for example: what the correct answer is
+- _Multi Select_ allows one or more of the field's choices to be selected.
 - _Score_ allows a value to be assigned to each of the field's choices
 
 It has the following extra settings:
 
 - **belongsTo**: The field id for the `form` input this should display fields from. If left blank it will default to the last defined form input on the current page.
-- **mode**: One of `select` or `score` (see above for differences)
+- **mode**: One of `select`, `multi-select`, or `score` (see above for differences)
 - **restrict**: Optional. Whether to restrict to `radio`, `checkbox` or `dropdown`. You can also combine multiple types using a pipe `|` like you would when using `znData`, ie: `text-input|date-picker|radio`
 
 ```js
