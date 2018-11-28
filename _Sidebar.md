@@ -40,6 +40,8 @@
 
 [[Custom Field Types]]
 
+[[Accessing Settings in Controller]]
+
 # Cookbook
 
 [Index](https://github.com/ZengineHQ/zn-frontend-config/wiki/Cookbook)
