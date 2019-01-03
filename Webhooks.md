@@ -92,6 +92,8 @@ Of course, the filter syntax in this example is exactly what the Zengine API is 
 })
 ```
 
+**Important**: if you are building a custom dropdown for prefixes, for the 'equals' relationship, use `'is'` instead of `''`, as an empty string does not pass form validation. The frontend-config will automatically adjust `'is'` to `''` when saving your filter. If you are hard-coding the prefix, use `''` like usual, as this will not need to pass any form validation.
+
 In this example, the filter has been set up so that the webhook only triggers when the value of a user-determined field matches up in a user-determined way (i.e. greater than, less than, equal to, etc.) to a user-determined numeric threshold. If the user selects a field with ID of 456, a mode of 'min', and a threshold value of 5, then the resulting filter used to create this webhook will be:
 
 ```js
