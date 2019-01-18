@@ -12,6 +12,6 @@ config.field({
 
 ***
 
-Previous: [[Folder Input]] 
+Previous: [[Text Input]] 
 
-Next: [[Number Input]]
+Next: [[Password Input]]
