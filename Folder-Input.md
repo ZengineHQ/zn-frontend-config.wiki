@@ -28,4 +28,4 @@ config.field(formInput)
 
 Previous: [[Field Input]] 
 
-Next: [[Text Input]]
+Next: [[View Input]]
