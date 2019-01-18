@@ -20,6 +20,8 @@
 
 [Folder](https://github.com/ZengineHQ/zn-frontend-config/wiki/Folder-Input)
 
+[View](https://github.com/ZengineHQ/zn-frontend-config/wiki/View-Input)
+
 [Text](https://github.com/ZengineHQ/zn-frontend-config/wiki/Text-Input)
 
 [Textarea](https://github.com/ZengineHQ/zn-frontend-config/wiki/Textarea-Input)
