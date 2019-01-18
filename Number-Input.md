@@ -15,6 +15,6 @@ config.field({
 
 ***
 
-Previous: [[Textarea Input]] 
+Previous: [[Password Input]] 
 
 Next: [[Dropdown Input]]
