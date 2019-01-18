@@ -24,6 +24,8 @@
 
 [Textarea](https://github.com/ZengineHQ/zn-frontend-config/wiki/Textarea-Input)
 
+[Password](https://github.com/ZengineHQ/zn-frontend-config/wiki/Password-Input)
+
 [Number](https://github.com/ZengineHQ/zn-frontend-config/wiki/Number-Input)
 
 [Dropdown](https://github.com/ZengineHQ/zn-frontend-config/wiki/Dropdown-Input)
