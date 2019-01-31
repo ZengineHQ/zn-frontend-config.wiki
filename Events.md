@@ -8,7 +8,7 @@ config.on('init', function (data) {
 });
 ```
 
-None of the events, however, allow you to modify config data. This is by design but could by changed should there be a need for it!
+None of the events, however, allow you to modify config data. This is by design but could be changed should there be a need for it!
 
 You can chain multiple `on()` calls to subscribe to any number of events and also attach multiple listeners to the same event.
 
