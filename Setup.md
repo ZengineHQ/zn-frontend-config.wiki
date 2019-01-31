@@ -43,7 +43,7 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook
   });
 
   // For even more advanced usage you can enable webhook management.
-  $scope.webhook(webhook, {
+  $scope.config.webhook(webhook, {
     // url: 'https://postbin/foo123'
     url: 'my-service',
     'form.id': 'formId'
