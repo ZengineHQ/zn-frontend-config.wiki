@@ -26,6 +26,10 @@
 
 [Text](https://github.com/ZengineHQ/zn-frontend-config/wiki/Text-Input)
 
+[Radio](https://github.com/ZengineHQ/zn-frontend-config/wiki/Radio-Input)
+
+[Checkbox](https://github.com/ZengineHQ/zn-frontend-config/wiki/Checkbox-Input)
+
 [Textarea](https://github.com/ZengineHQ/zn-frontend-config/wiki/Textarea-Input)
 
 [Password](https://github.com/ZengineHQ/zn-frontend-config/wiki/Password-Input)
