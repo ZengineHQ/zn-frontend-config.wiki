@@ -4,6 +4,7 @@ It has the following extra setting:
 
 - **options**: An array of option definition objects:
 
+
 ```js
 config.field({
   id: 'myDropdown',
@@ -12,8 +13,14 @@ config.field({
   options: [
     {
       value: 'off',
-      label: 'Off'
+      label: 'Off',
+
     },
+     {
+      value: '',
+      label: '--------',
+      disabled: true
+    }
     {
       value: 'on',
       label: 'On'
