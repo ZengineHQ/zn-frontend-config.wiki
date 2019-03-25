@@ -4,14 +4,14 @@ It does not have a required option nor does it have help
 
 It has the following extra setting: 
 
-- **placeholder**: Optional. Some content to display when the input is blank.
+- **highlightedLabel**: Optional. if Highlighted true, then this is what is displayed when the checkbox is checked. More like a shorter label for name.
 
 ```js
 config.field({
   id: 'myText',
   name: 'Do you like this?',
   type: 'radio',
-  highlightedLabel: 'What is displayed when true and highlighted is set'
+  highlightedLabel: 'Likes it'
 });
 ```
 
