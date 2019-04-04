@@ -30,6 +30,8 @@
 
 [Checkbox](https://github.com/ZengineHQ/zn-frontend-config/wiki/Checkbox-Input)
 
+[Date](https://github.com/ZengineHQ/zn-frontend-config/wiki/Date-Input)
+
 [Textarea](https://github.com/ZengineHQ/zn-frontend-config/wiki/Textarea-Input)
 
 [Password](https://github.com/ZengineHQ/zn-frontend-config/wiki/Password-Input)
