@@ -11,6 +11,7 @@ The Config API exposes a handful on methods for building your configuration page
 
 There are also a couple methods for more advanced use cases:
 
+- **id(_string_)**: Create an identifier for each instance
 - **fieldType(_object_)**: Defines a custom field type
 - **on(_string_, _function_)**: Registers a callback to run when a given event occurs
 
