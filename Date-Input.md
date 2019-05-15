@@ -1,15 +1,14 @@
 A `date` input allows you to pick a date using a datepicker popup.
 
-The possible field settings for a `date` input are as follows;
+The possible field settings for a `date` input are as follows:
 
 ```js
 config.field({
   id: 'dateFieldId',
-  name: 'Date',
-  help: 'Pick a date.',
+  name: 'Name For a Date Field',
+  help: 'Pick a date',
   type: 'date',
   options: {
-    date: new Date(),
     format: 'yy',
     mode: 'year',
     showWeeks: false
@@ -17,40 +16,38 @@ config.field({
 })
 ```
 
-The ```options``` are optional; if ```options``` is not included, the date picker will use the following defaults;
+The ```options``` are optional; if ```options``` is not included, the date picker will use the following defaults:
 
 ```js
 options: {
-  date: new Date(),
-  format: 'M/d/yyyy',
+  format: 'MM/dd/yyyy',
   mode: 'day',
-  showWeeks: 'true'	
+  showWeeks: 'false'	
 }
 ```
 
-Which will result in today's date formatted as ```4/3/2019```, and the date picker displaying all of the days of the month, as well as the week numbers.
+The default configuration displays the date as 'MM/dd/yyyy', but it saves the date as 'yyyy-MM-dd', which is the format accepted by the Zengine API.
+
+Using the default configuration; today's date is displayed as ```04/15/2019```, while the date picker displays the days of each month, and the date will be saved as ```2019-04-15```.
+
+If you'd prefer to __display and save__ the date in the ```MM/dd/yyyy``` format, provide ```options```
+containing the desired format:
+
+```js
+options: {
+	format: 'MM/dd/yyyy'
+}
+```
 
 <p align="center">
   <img src="https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/date-input.png" width="300">
 </p>
 
-The ```date``` option can be configured with any date, as long as it is an instance of the ```Date``` object.
+
+The options for for date formatting are:
 
 ```js
-// valid
-options: {
-  date: new Date('March 31, 2019')
-}
-
-// invalid
-options: {
-  date: 'March 31, 2019'
-}
-```
-
-There are three acceptable ```format``` options;
-
-```js
+'MM/dd/yyyy' // 04/15/2019
 'M/d/yyyy' // 4/3/2019
 'yyyy' // 2019
 'yy' // 19
