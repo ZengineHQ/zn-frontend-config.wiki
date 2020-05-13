@@ -115,7 +115,7 @@ Use `replaceField` when the value will be a field ID that needs to be prefixed w
 Hey, alright, relax!  This was supposed to be a good thing... ok, so if you want full control over how your webhooks are managed, you can still do it the old-school way using events (which is pretty much what the config module is doing for you anyway):
 
 ```js
-.on('save', function (data) {
+.on('beforeSave', function (data) {
   if (!('webhookId' in data)) {
     var options = {
       url: 'check',
