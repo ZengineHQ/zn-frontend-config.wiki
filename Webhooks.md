@@ -110,6 +110,36 @@ In this example, the filter has been set up so that the webhook only triggers wh
 
 Use `replaceField` when the value will be a field ID that needs to be prefixed with 'field', and `replaceValue` for all other values that don't require augmentation. Naturally, because a prefix cannot be a field ID, using `replaceField` with prefix will break your plugin, as will allowing users to select a prefix that is not accepted by the Zengine API.
 
+## Multiple Webhooks
+Need multiple webhooks in your plugin? Just pass an array to the `.webhook` function as follows:
+
+```js
+plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook', function ($scope, Config, webhookService) {
+  $scope.config = new Config('My Awesome Config')
+    // Create a simply dummy form.
+    .page('first page')
+    .field({
+      id: 'myField',
+      type: 'form',
+      name: 'Form'
+    })
+    .field({
+      id: 'myOtherField',
+      type: 'form',
+      name: 'Form'
+    })
+    .webhook(webhookService, [{
+      url: 'my_backend_service',
+      'form.id': 'myField'
+    }, {
+      url: 'my_other_backend_service',
+      'form.id': 'myOtherField'
+    }])
+}]);
+```
+
+which will save your webhook ids/keys as `webhook0Id`, `webhook1Id` `webhook0Key`, `webhook1Key` in firebase.
+
 ## But wait, I want more control!
 
 Hey, alright, relax!  This was supposed to be a good thing... ok, so if you want full control over how your webhooks are managed, you can still do it the old-school way using events (which is pretty much what the config module is doing for you anyway):
