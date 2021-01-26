@@ -21,6 +21,36 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook
 }]);
 ```
 
+You can also include multiple webhooks,
+
+```js
+plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook', function ($scope, Config, webhookService) {
+  $scope.config = new Config('My Awesome Config')
+    .page('first page')
+    .field({
+      id: 'formOne',
+      type: 'form',
+      name: 'Form One'
+    })
+    .field({
+      id: 'formTwo',
+      type: 'form',
+      name: 'Form Two'
+    })
+    // Enable webhook management with an array of configuration objects.
+    .webhook(webhookService, [
+        {
+            url: 'first-service',
+            'form.id': 'formOne' // same as the form id above
+        },
+        {
+            url: 'second-service',
+            'form.id': 'formTwo' // same as the form id above
+        }
+    ]);
+}]);
+```
+
 Note: The `webhookService` variable passed as the first argument to the `.webhook()` function is `wgnWebhook` from _@zenginehq/frontend-webhooks_.
 
 ## Behind the Scenes
