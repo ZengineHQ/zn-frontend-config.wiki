@@ -67,9 +67,59 @@ So what's really going on here?  When we call `.webhook()` the config module wil
 
 It's a bit awkward but doing it like this means we don't need to make the config module depend on the webhook module; it merely knows to use it if its available.
 
-## Filter Parameters
+## Activity Filter
+
+The activity filter is a way of only receiving webhooks when a certain activity happens. For an automation, it's likely that the automation doesn't need to receive delete events. In this case, the activity filter can be used to specify that the webhook should only fire for create and update actions.
+
+```js
+.webhook(webhookService, {
+  url: 'my_backend_service',
+  'form.id': 'myField',
+  activityFilter: {
+    actions: ['create', 'update']
+  }
+})
+```
+
+One common use case is to use a folder change as a trigger for an automation. To only receive webhooks when a record moves into a certain folder, you can specify a folder id in the activity filter:
+
+```js
+.webhook(webhookService, {
+  url: 'my_backend_service',
+  'form.id': 'myField',
+  activityFilter: {
+    actions: ['create', 'update'],
+    folder: {
+      id: 1000
+    }
+  }
+})
+```
+
+In the above case, the folder id was hard coded, but usually you will be prompting the user to specify a folder using a folder field picker. To support a user supplied folder id, use `replaceFolder` with the folder field as the folder id value, like below:
+
+```js
+.webhook(webhookService, {
+  url: 'my_backend_service',
+  'form.id': 'myField',
+  activityFilter: {
+    actions: ['create', 'update'],
+    folder: {
+      id: {
+        replaceFolder: 'folderIdField'
+      }
+    }
+  }
+})
+```
+
+The activity filter should be used whenever possible to limit the number of outgoing webhooks to your service. This is the preferred way of evaluating whether an action should be taken by a webhook, rather than doing similar evaluation in your webhook logic.
+
+## Record Filter
 
 Webhooks can be fine-tuned using the filter parameter to respond only to events that pertain to certain records. Refer to the [filter documentation](https://zenginehq.github.io/developers/rest-api/conventions/data-filters/) for more details on possible filter configurations.
+
+**Important**: note that webhooks will always fire when a record matching this filter is created, updated, or deleted. Specifying a filter does not fire just once when the webhook first matches the filter conditions. If you only want a webhook to fire when a record moves into a folder, see the Activity Filter above.
 
 To create a webhook with a filter using the Config module, simply include your filter in the webhook options:
 
