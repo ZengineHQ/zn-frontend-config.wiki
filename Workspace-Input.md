@@ -14,6 +14,34 @@ config.field({
 });
 ```
 
+- **filter**: A function used to filter the workspaces in the dropdown.
+
+```js
+const workspaceIds = [1, 2, 3];
+
+config.field({
+  id: 'myWorkspace',
+  name: 'Pick a workspace',
+  help: 'This is some help text',
+  type: 'workspace',
+  filter: function(ws) {
+	  return workspaceIds.includes(ws.id);
+  }
+});
+```
+
+- **orderBy**: The key used to sort the workspace list. The default is `id`. To sort in reverse, prefix with a `-` character.
+
+```js
+config.field({
+  id: 'myWorkspace',
+  name: 'Pick a workspace',
+  help: 'This is some help text',
+  type: 'workspace',
+  orderBy: 'name'
+});
+```
+
 ***
 
 Previous: [[Choice Input]] 
