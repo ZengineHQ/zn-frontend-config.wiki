@@ -30,7 +30,7 @@ config.field({
 });
 ```
 
-- **orderBy**: The key used to sort the workspace list. The default is `id`. To sort in reverse, prefix with a `-` character.
+- **orderBy**: The key used to sort the workspace list. The default is `id`. To sort in reverse order, prefix with a `-` character.
 
 ```js
 config.field({
