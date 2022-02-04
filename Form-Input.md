@@ -18,7 +18,7 @@ config.field({
 });
 ```
 
-- **filter**: A function used to filter the forms in the dropdown.
+- **filter**: Optional. A function used to filter the forms in the dropdown.
 
 ```js
 const formIds = [1, 2, 3];
@@ -34,7 +34,7 @@ config.field({
 });
 ```
 
-- **orderBy**: The key used to sort the form list. The default is `order`, which is the form order in the workspace. To sort in reverse order, prefix with a `-` character.
+- **orderBy**: Optional. The key used to sort the form list. The default is `order`, which is the form order in the workspace. To sort in reverse order, prefix with a `-` character.
 
 ```js
 config.field({
