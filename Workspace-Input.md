@@ -14,7 +14,7 @@ config.field({
 });
 ```
 
-- **filter**: A function used to filter the workspaces in the dropdown.
+- **filter**: Optional. A function used to filter the workspaces in the dropdown.
 
 ```js
 const workspaceIds = [1, 2, 3];
@@ -30,7 +30,7 @@ config.field({
 });
 ```
 
-- **orderBy**: The key used to sort the workspace list. The default is `id`. To sort in reverse order, prefix with a `-` character.
+- **orderBy**: Optional. The key used to sort the workspace list. The default is `id`. To sort in reverse order, prefix with a `-` character.
 
 ```js
 config.field({
