@@ -48,6 +48,8 @@
 
 [Workspace](https://github.com/ZengineHQ/zn-frontend-config/wiki/Workspace-Input)
 
+[Secure](https://github.com/ZengineHQ/zn-frontend-config/wiki/Secure-Input)
+
 # Advanced
 
 [[Events]]
