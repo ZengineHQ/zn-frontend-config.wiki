@@ -8,7 +8,7 @@ The Config API exposes a handful on methods for building your configuration page
 - **display(_string_)**: One of `'list'` or `'grid'` will set the initial display type. Defaults to `'grid'`. (as of 3.10.1)
 - **page(_string_)**: Add a page, simply give it a unique title
 - **field(_object_)**: Add a field
-- **secure(_boolean_)**: Allows the usage of secure fields which requires secureSettings setup
+- **secure(_boolean_)**: Allows the usage of secure fields which requires [secureSettings](https://github.com/ZengineHQ/zn-frontend-config/wiki/Secure-Input) setup
 
 There are also a couple methods for more advanced use cases:
 
