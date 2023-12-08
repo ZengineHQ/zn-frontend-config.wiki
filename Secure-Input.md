@@ -1,4 +1,4 @@
-A `secure` input is just like a simple password field, except that typed characters are hidden when displayed and can not be read. Only the backend services can read the values as defined in the firebase settings. It is only working currently with configs.multiple and to enable you need to add config.secure(true) to your settings.controller.
+A `secure` input is just like a simple password field, except that typed characters are hidden when displayed and can not be read. Only the backend services can read the values as defined in the firebase settings. It is only working currently with configs.multiple and to enable you need to add [config.secure(true) ](https://github.com/ZengineHQ/zn-frontend-config/wiki/API)to your settings.controller.
 
 It requires that your firebase rules have the `secureSettings` entry as described below:
 ```
