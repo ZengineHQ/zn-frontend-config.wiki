@@ -14,6 +14,7 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook
   // Create and configure a new Config instance and assign it to the $scope for the directive.
   $scope.config = new Config('My Awesome Settings')
     .multi(false)
+    .copyConfig(false)
     .toggle(true)
     .help('this is some help text')
     .icon('emo-sunglasses')
