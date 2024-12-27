@@ -30,7 +30,7 @@ All fields (except the special _markup_ one) have the following common options:
 - **help**: Optional. Help text to display below the input
 - **required**: One of `true` to make the input required or `false` to make it optional. Defaults to `true`.
 - **type**: The `field type` (see below)
-- **notCopyable**: When copyable is enabled this field is excluded from the copy
+- **notCopyable**: When copyable is enabled this field is excluded from the copy. Defaults to `false`.
 - **highlighted**: One of `true` or `false` to mark the input as highlighted. Highlighted inputs are displayed on the configuration list. **Note**: Only 2 fields can be highlighted at any given moment.
 - **visible**: `function(config, fieldDef)`. Only show this field if the callback passed evaluates to true. 
 
