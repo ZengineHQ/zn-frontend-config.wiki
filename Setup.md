@@ -23,18 +23,21 @@ plugin.controller('wgnSettingsCtrl', ['$scope', 'wgnConfigSettings', 'wgnWebhook
       id: 'formId',
       name: 'Eligibility Form',
       help: 'The form which contains the eligibility data.',
-      type: 'form'
+      type: 'form',
+      notCopyable: true,
     })
     .field({
       id: 'submittedFolder',
       name: 'Submitted Folder',
       help: 'The folder records go to when they are submitted.',
+      notCopyable: false,
       type: 'folder',
     })
     .field({
       id: 'scoreField',
       name: 'Score',
       type: 'field',
+      notCopyable: true,
       restrict: 'text-input|number'
     });
 	
