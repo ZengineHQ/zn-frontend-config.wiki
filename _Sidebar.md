@@ -52,6 +52,8 @@
 
 [Secure](https://github.com/ZengineHQ/zn-frontend-config/wiki/Secure-Input)
 
+[Dynamic](https://github.com/ZengineHQ/zn-frontend-config/wiki/Dynamic-Input)
+
 # Advanced
 
 [[Events]]
