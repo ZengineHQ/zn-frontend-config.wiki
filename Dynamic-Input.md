@@ -18,7 +18,11 @@ config.field({
 
 <img src="https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/dynamic-number.png" width="400">
 
+</br>
+
 <img src="https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/dynamic-date.png" width="400">
+
+</br>
 
 <img src="https://github.com/ZengineHQ/zn-frontend-config/blob/master/screenshots/dynamic-checkbox.png" width="400">
 
