@@ -10,7 +10,7 @@ It has the following extra setting:
 config.field({
   id: 'myText',
   name: 'Do you like this?',
-  type: 'radio',
+  type: 'checkbox',
   highlightedLabel: 'Likes it'
 });
 ```
